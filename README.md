@@ -47,3 +47,8 @@ Este projeto consiste num sistema de segurança para um cofre eletrónico utiliz
 * **Senha Mestra**: Definida no código como `{8, 1, 9, 2}`.
 * **Mapeamento**: O valor analógico do potenciómetro (0-1023) é mapeado para um intervalo de 0 a 9 para facilitar a escolha.
 * **Controlo de Estado**: Utiliza variáveis como `pos_atual` para rastrear o progresso da senha e `sistema_travado` para impedir entradas após a verificação até que o sistema seja reiniciado.
+
+## Alunos
+
+* **Nome**: Arthur Barbosa Zanvetor **R.A.**: 24.124.063-9
+* **Nome**: Bernardo Norberto Castaldelli **R.A.**: 24.124.007-6
